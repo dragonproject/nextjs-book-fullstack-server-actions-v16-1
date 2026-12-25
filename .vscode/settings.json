@@ -1,0 +1,18 @@
+{
+    "workbench.statusBar.visible": true,
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#1073cf2d",
+        "editor.lineHighlightBorder": "#9fced11f",
+        "statusBar.background": "#db2777",
+        "statusBar.foreground": "#ffffff",
+        "statusBar.noFolderBackground": "#db2777",
+        "statusBar.noFolderForeground": "#ffffff",
+        "statusBar.debuggingBackground": "#db2777",
+        "statusBar.debuggingForeground": "#ffffff",
+        "titleBar.activeBackground": "#db2777",
+        "titleBar.activeForeground": "#ffffff",
+        "titleBar.inactiveBackground": "#db2777",
+        "titleBar.inactiveForeground": "#ffffff",
+        "titleBar.border": "#db2777"
+    }
+}
